@@ -45,6 +45,7 @@ Lưu ý: 84967 ở đây là tên máy tính của tui, còn máy mọi người
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/7e2d8748-66ba-4d97-bedb-74761ce069d9)
 
 + Làm xong hiển thị như thế này là được: 
+
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/d2024a1c-b2ee-400f-9fa0-89440432d509)
 
 - Terminal
