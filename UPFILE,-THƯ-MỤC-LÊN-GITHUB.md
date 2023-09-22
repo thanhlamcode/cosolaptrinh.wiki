@@ -10,15 +10,19 @@
 
 - Hiển thị những thanh cơ bản và cần thiết:
 - Solution Explorer: Vào View
+
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/a35e30ea-9d59-469b-b0c6-7c3b9a5535b9)
 
 + Ở thanh Solution, ngay phía trên góc trái click vào nó
+
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/7b78b7fe-4c5a-4e85-80ac-4a2937390ece)
 
 + Double click vào Folder View
+
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/55006ae8-c475-4463-b776-0c07d0684273)
 
 + Và các file cần tìm đều nắm trong thư mục này
+
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/76b2e2da-d335-4d64-a144-400118070eec)
 
 - Server Explorer: 
