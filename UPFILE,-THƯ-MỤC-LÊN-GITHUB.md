@@ -49,7 +49,7 @@ Lưu ý: 84967 ở đây là tên máy tính của tui, còn máy mọi người
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/d2024a1c-b2ee-400f-9fa0-89440432d509)
 
 - Terminal
-+ Mục đích: Thực hiện truy vấn bằng câu lệnh git để upfile, chỉnh sửa lên github. Mọi người có thể sử dụng web trên github để thực hiện như gõ câu lệnh trong terminal thì sẽ tiện lợi hơn mặc dù lúc đầu học sẽ có phần hơi khó.
++ Mục đích: Thực hiện truy vấn bằng câu lệnh git để upfile, chỉnh sửa lên github. Mọi người có thể sử dụng web trên github để thực hiện như gõ câu lệnh trong terminal thì sẽ tiện lợi hơn mặc dù lúc đầu học sẽ có phần hơi khó khăn.
 
 + Vào View, chọn Terminal
 ![image](https://github.com/thanhlamcode/thanhlamcode/assets/115802360/de8fd261-0998-4190-8862-0dcc1e45ae1f)
